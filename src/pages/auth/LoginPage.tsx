@@ -145,7 +145,7 @@ export function LoginPage() {
             بوابة الشركات
           </div>
           <h2 className="text-4xl font-bold leading-tight mb-4">
-            اكتشف المواهب السعودية الصاعدة
+            اكتشف مواهب الخريجين الصاعدة
           </h2>
           <p className="text-white/80 leading-relaxed mb-8">
             منصة GradShow تربطك بأفضل الخريجين من برامج 90Soft التدريبية.
