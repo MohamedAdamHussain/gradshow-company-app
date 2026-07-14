@@ -156,7 +156,7 @@ function PodiumCard({
             </p>
           </Link>
           <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm rounded-full px-4 py-2">
-            <span className="text-2xl font-bold">{entry.averageScore.toFixed(1)}</span>
+            <span className="text-2xl font-bold">{(entry.averageScore ?? 0).toFixed(1)}</span>
             <span className="text-xs text-white/80">متوسط الدرجة</span>
           </div>
           <div className="mt-3 text-xs text-white/80">

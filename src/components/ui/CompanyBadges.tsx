@@ -69,7 +69,7 @@ export function ScoreBadge({ score, size = 'md' }: { score: number | null; size?
       size === 'lg' && 'text-sm px-3 py-1.5',
     )}>
       <span className="text-[10px] opacity-70">★</span>
-      {score.toFixed(1)}
+      {Number(score).toFixed(1)}
     </span>
   )
 }
@@ -134,7 +134,7 @@ export function SkillBar({
             </span>
           </div>
           <span className="text-xs font-bold text-ink-700 dark:text-ink-200">
-            {score.toFixed(1)}<span className="text-ink-400">/{maxScore}</span>
+            {Number(score).toFixed(1)}<span className="text-ink-400">/{maxScore}</span>
           </span>
         </div>
         <div className="h-2 bg-ink-100 dark:bg-ink-800 rounded-full overflow-hidden">

@@ -402,9 +402,13 @@ export function StudentProfilePage() {
 
                 <div className="space-y-4">
                   {proposals.map((proposal: any) => {
-                    const avgScore = proposal.impactScore && proposal.innovationScore && proposal.executionScore
-                      ? ((proposal.impactScore + proposal.innovationScore + proposal.executionScore) / 3).toFixed(1)
-                      : null
+                    const impact = Number(proposal.impactScore)
+                    const innovation = Number(proposal.innovationScore)
+                    const execution = Number(proposal.executionScore)
+                    const avgScore =
+                      impact && innovation && execution
+                        ? ((impact + innovation + execution) / 3).toFixed(1)
+                        : null
 
                     return (
                       <motion.div

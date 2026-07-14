@@ -58,8 +58,11 @@ export async function logoutApi(): Promise<void> {
 // ============== DASHBOARD ==============
 
 export async function getDashboardStatsApi(): Promise<CompanyDashboardStats> {
-  const { data } = await api.get<CompanyDashboardStats>('/company/dashboard/stats')
-  return data
+  const { data } = await api.get('/company/dashboard/stats')
+  // ✨ FIX: الـ backend يُرجِع snake_case (top_average_score, total_students, ...)
+  // لازم تحويل camelCase عشان stats.topAverageScore ما تكونش undefined
+  // (وإلا .toFixed(1) في DashboardPage تنفجر في الإنتاج)
+  return transformToCamelCase<CompanyDashboardStats>(data)
 }
 
 // ============== STUDENTS (للقراءة فقط) ==============

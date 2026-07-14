@@ -69,7 +69,7 @@ function DashboardContent() {
             <StatCard label="إجمالي الطلاب" value={stats.totalStudents} icon={Users} variant="accent" delay={0} />
             <StatCard label="الأعمال المقبولة" value={stats.acceptedSubmissions} icon={Sparkles} variant="success" delay={0.05} />
             <StatCard label="هاكاثون نشط" value={stats.activeHackathons} icon={Target} variant="warning" delay={0.1} />
-            <StatCard label="أعلى متوسط" value={stats.topAverageScore.toFixed(1)} icon={TrendingUp} variant="info" delay={0.15} />
+            <StatCard label="أعلى متوسط" value={(stats.topAverageScore ?? 0).toFixed(1)} icon={TrendingUp} variant="info" delay={0.15} />
             <StatCard label="مشاريع مميزة" value={stats.featuredProjects} icon={Award} variant="accent" delay={0.2} />
             <StatCard label="الدفعات" value={stats.batchesCount} icon={Trophy} variant="default" delay={0.25} />
           </>
